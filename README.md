@@ -10,7 +10,7 @@
 
 > *"Transformo processos e dados em soluções práticas, sempre buscando aprender e melhorar."*
 
-Desenvolvedor backend e analista de sistemas com foco em automação, dados e APIs.  
+Desenvolvedor backend / Analista de Sistemas / Automações / Dados / APIs.  
 Atualmente na **Luizalabs** — Python, SRE e automações.  
 Graduado em Sistemas de Informação · Especialização em Banco de Dados · **MBA em Engenharia de Software com IA** (em andamento).
 
